@@ -174,7 +174,7 @@ Permissions are switched on per connection, and one you leave off is a tool your
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It cannot change anything in this account — Read-only. This connection asks Atlassian for no permission to change anything, so no card can propose one; The grant covers the one site picked when it was made. Another site on the same account is another connection. | No, read only |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It cannot change anything in this account — Read-only. This connection asks Atlassian for no permission to change anything, so no change can be made through it; The grant covers the one site picked when it was made. Another site on the same account is another connection. | No, read only |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
@@ -205,7 +205,7 @@ Permissions are switched on per connection, and one you leave off is a tool your
 <details>
 <summary>You want the assistant to create or move issues.</summary>
 
-**Why:** This connector asks only to read. The write permission is not requested, so no card can propose a change here.
+**Why:** This connector asks only to read. The write permission is not requested, so your assistant cannot change anything here.
 
 **Fix:** Tell us. It is a decision about personal data rather than a technical limit, and knowing somebody wants it is what would reopen it.
 
@@ -215,7 +215,7 @@ Permissions are switched on per connection, and one you leave off is a tool your
 
 Connecting sends you to Atlassian, where you pick the site this connection covers. The others on your account are not included, so a company with two sites makes two connections. Then ask your assistant about your work: issue searches, a project's issues, what is in a sprint, and what was said in an issue's comments. The answers are Jira's own rather than figures HeyMetra has checked.
 
-**Read-only, and that is a decision rather than a limit.** Atlassian offers a write permission and this connector does not ask for it, because approving a change would store personal data about Atlassian users in HeyMetra. Reading keeps that from happening at all.
+**Read-only, and that is a decision rather than a limit.** Atlassian offers a write permission and this connector does not ask for it, because making a change would store personal data about Atlassian users in HeyMetra. Reading keeps that from happening at all.
 
 <details>
 <summary>About Jira</summary>
@@ -231,7 +231,7 @@ The reason to read Jira through HeyMetra rather than through a server that only 
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
